@@ -1,0 +1,1 @@
+const String SERVER_KEY = "YOUR_FIREBASE_SERVER_KEY";
